@@ -1,0 +1,6 @@
+*.sqlite
+*.sqlite.zip
+*.xml
+*.jl
+dist/
+__pycache__/

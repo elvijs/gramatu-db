@@ -1,0 +1,3 @@
+pyarrow
+rapidfuzz
+scikit-learn
