@@ -32,6 +32,7 @@ group by decade;
 
 - **An empty `typeface` means unknown, not roman.** The library notes Gothic type, but not always.
 - `typeface`, `spelling`, `script`, places and year each have a `*_basis` column. Values marked "inferred" were worked out by rule or by a statistical model and can be wrong.
+- `spelling` still uses broad values (`old`, `mixed`, `reformed`). The finer stages that will replace them for Latvian are defined in [docs/spelling-stages.md](docs/spelling-stages.md).
 - Some records modernise the title, which hides old spelling, mostly in Latvian titles of about 1919–1925 and Russian titles before 1918.
 - Foreign-language books before 1830 are far from complete.
 - `possible_duplicate_of` flags likely duplicates. None have been removed.
